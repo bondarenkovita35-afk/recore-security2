@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RedCore Security — Cyber Defense Landing</title>
+    <meta name="description"
+        content="RedCore Security — киберзащита, мониторинг угроз и защита данных в неоновом техно-стиле." />
+
+    <!-- Google Font: Orbitron -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-dark">
+    <!-- BACKGROUND EFFECT -->
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header__inner">
+            <div class="header__logo">
+                <span class="logo-mark">RC</span>
+                <span class="logo-text" data-i18n="brand.name">RedCore Security</span>
+            </div>
+
+            <nav class="nav">
+                <a href="#hero" class="nav__link" data-i18n="nav.home">Главная</a>
+                <a href="#services" class="nav__link" data-i18n="nav.services">Сервисы</a>
+                <a href="#solutions" class="nav__link" data-i18n="nav.solutions">Решения</a>
+                <a href="#contact" class="nav__link" data-i18n="nav.contact">Контакт</a>
+            </nav>
+
+            <!-- LANGUAGE SWITCH -->
+            <div class="lang-switch">
+                <button class="lang-btn is-active" data-lang="ru">RU</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="sv">SV</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="section hero">
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <p class="hero__tag" data-i18n="hero.tag">КИБЕРЗАЩИТА • МОНИТОРИНГ • РЕАГИРОВАНИЕ</p>
+                <h1 class="hero__title glitch" data-i18n="hero.title">
+                    Мы ставим щит между тобой и киберугрозами
+                </h1>
+                <p class="hero__subtitle" data-i18n="hero.subtitle">
+                    RedCore Security помогает защитить данные, системы и репутацию. Без лишних слов — только практичная
+                    безопасность.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="#contact" class="btn btn-primary" data-i18n="hero.cta_primary">
+                        Запросить аудит
+                    </a>
+                    <a href="#services" class="btn btn-ghost" data-i18n="hero.cta_secondary">
+                        Посмотреть сервисы
+                    </a>
+                </div>
+
+                <div class="hero__meta">
+                    <span data-i18n="hero.meta1">24/7 мониторинг</span>
+                    <span data-i18n="hero.meta2">Киберщит для малого бизнеса</span>
+                    <span data-i18n="hero.meta3">Фокус на реальных рисках</span>
+                </div>
+            </div>
+
+            <div class="hero__visual">
+                <div class="holo-core">
+                    <div class="holo-ring holo-ring--outer"></div>
+                    <div class="holo-ring holo-ring--middle"></div>
+                    <div class="holo-ring holo-ring--inner"></div>
+                    <div class="holo-core__pulse"></div>
+                    <div class="holo-core__label" data-i18n="hero.holo_label">
+                        LIVE THREAT MAP
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT / WHY -->
+    <section class="section section--dim" id="about">
+        <div class="container grid grid--2">
+            <div class="fade-in">
+                <h2 class="section__title" data-i18n="about.title">Почему киберзащита важна</h2>
+                <p class="section__text" data-i18n="about.text1">
+                    Атаки стали дешевыми для хакеров и дорогими для бизнеса. Утечка данных, простой систем, потеря
+                    клиентов — всё это может произойти за одну ночь.
+                </p>
+                <p class="section__text" data-i18n="about.text2">
+                    RedCore Security помогает увидеть риски заранее и закрыть самые уязвимые места до того, как случится
+                    инцидент.
+                </p>
+            </div>
+            <div class="about__highlights fade-in">
+                <div class="chip" data-i18n="about.chip1">Атаки на пароли и почту</div>
+                <div class="chip" data-i18n="about.chip2">Фишинговые кампании</div>
+                <div class="chip" data-i18n="about.chip3">Доступ к внутренним системам</div>
+                <div class="chip" data-i18n="about.chip4">Обучение сотрудников</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+        <div class="container">
+            <h2 class="section__title" data-i18n="services.title">Ключевые сервисы</h2>
+            <p class="section__subtitle" data-i18n="services.subtitle">
+                Мы не продаём “магические коробки”. Только понятные сервисы, которые решают конкретные задачи.
+            </p>
+
+            <div class="grid grid--3 cards">
+                <article class="card fade-in">
+                    <h3 class="card__title" data-i18n="services.audit_title">RedCore Audit</h3>
+                    <p class="card__text" data-i18n="services.audit_text">
+                        Базовый аудит безопасности: пароли, доступы, резервные копии, слабые места в инфраструктуре и
+                        документации.
+                    </p>
+                    <ul class="card__list">
+                        <li data-i18n="services.audit_li1">Проверка основных систем</li>
+                        <li data-i18n="services.audit_li2">Краткий отчёт и приоритеты</li>
+                        <li data-i18n="services.audit_li3">План первых шагов</li>
+                    </ul>
+                </article>
+
+                <article class="card fade-in">
+                    <h3 class="card__title" data-i18n="services.monitor_title">RedCore Monitor</h3>
+                    <p class="card__text" data-i18n="services.monitor_text">
+                        Непрерывный мониторинг критичных систем и оповещения при подозрительной активности.
+                    </p>
+                    <ul class="card__list">
+                        <li data-i18n="services.monitor_li1">Алерты о необычных входах</li>
+                        <li data-i18n="services.monitor_li2">Логи и простые отчёты</li>
+                        <li data-i18n="services.monitor_li3">Рекомендации по действиям</li>
+                    </ul>
+                </article>
+
+                <article class="card fade-in">
+                    <h3 class="card__title" data-i18n="services.training_title">RedCore Human</h3>
+                    <p class="card__text" data-i18n="services.training_text">
+                        Обучение команды: как распознать фишинг, работать с паролями и не слить данные злоумышленникам.
+                    </p>
+                    <ul class="card__list">
+                        <li data-i18n="services.training_li1">Короткие сессии для сотрудников</li>
+                        <li data-i18n="services.training_li2">Материалы на понятном языке</li>
+                        <li data-i18n="services.training_li3">Фокус на реальных сценариях</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTIONS / HOW WE WORK -->
+    <section class="section section--dim" id="solutions">
+        <div class="container">
+            <h2 class="section__title" data-i18n="solutions.title">Как мы работаем</h2>
+            <div class="timeline">
+                <div class="timeline__item fade-in">
+                    <div class="timeline__step">01</div>
+                    <div>
+                        <h3 class="timeline__title" data-i18n="solutions.step1_title">Короткий созвон</h3>
+                        <p class="timeline__text" data-i18n="solutions.step1_text">
+                            Обсуждаем, что именно нужно защитить: аккаунты, офисную сеть, сайт, облачные сервисы или всё
+                            вместе.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item fade-in">
+                    <div class="timeline__step">02</div>
+                    <div>
+                        <h3 class="timeline__title" data-i18n="solutions.step2_title">Приоритеты угроз</h3>
+                        <p class="timeline__text" data-i18n="solutions.step2_text">
+                            Определяем самые слабые места и выбираем, с чего начать, чтобы получить максимальный эффект.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item fade-in">
+                    <div class="timeline__step">03</div>
+                    <div>
+                        <h3 class="timeline__title" data-i18n="solutions.step3_title">Внедрение защиты</h3>
+                        <p class="timeline__text" data-i18n="solutions.step3_text">
+                            Настраиваем защиту, мониторинг и учим команду пользоваться новыми инструментами.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline__item fade-in">
+                    <div class="timeline__step">04</div>
+                    <div>
+                        <h3 class="timeline__title" data-i18n="solutions.step4_title">Поддержка</h3>
+                        <p class="timeline__text" data-i18n="solutions.step4_text">
+                            При необходимости помогаем реагировать на инциденты и обновляем защиту при появлении новых
+                            угроз.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section class="section" id="contact">
+        <div class="container grid grid--2 contact">
+            <div class="fade-in">
+                <h2 class="section__title" data-i18n="contact.title">Готов поставить цифровой щит?</h2>
+                <p class="section__text" data-i18n="contact.text">
+                    Оставь короткое сообщение — мы вернёмся с предложением по аудиту и первым шагам. Без обязательств.
+                </p>
+                <ul class="contact__bullets">
+                    <li data-i18n="contact.b1">Без цен и тарифных таблиц — только обсуждение задач.</li>
+                    <li data-i18n="contact.b2">Простой язык без сложного техно-жаргона.</li>
+                    <li data-i18n="contact.b3">Фокус на реальной пользе для бизнеса.</li>
+                </ul>
+            </div>
+
+            <form class="contact__form fade-in" autocomplete="off">
+                <div class="field">
+                    <label for="name" data-i18n="form.name_label">Имя / Компания</label>
+                    <input id="name" name="name" type="text" placeholder="" />
+                </div>
+                <div class="field">
+                    <label for="email" data-i18n="form.email_label">Email для связи</label>
+                    <input id="email" name="email" type="email" />
+                </div>
+                <div class="field">
+                    <label for="message" data-i18n="form.msg_label">Кратко опиши, что нужно защитить</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full" data-i18n="form.submit">
+                    Отправить запрос
+                </button>
+                <p class="form__note" data-i18n="form.note">
+                    Форма демонстрационная. Данные никуда не отправляются — это портфолио-лендинг.
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__left">
+                <p class="footer__text" data-i18n="footer.copy">
+                    © RedCore Security — концепт-проект для портфолио.
+                </p>
+                <p class="footer__text" data-i18n="footer.by">
+                    Дизайн и разработка: VS LiteCode Studio.
+                </p>
+            </div>
+            <div class="footer__logo">
+                <img src="img/logo-vs.svg" alt="VS LiteCode Studio" class="logo-vs-glow">
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="btn-top" aria-label="Back to top">▲</button>
+
+    <!-- SCRIPTS -->
+    <script src="lang.js"></script>
+    <script src="effects.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
